@@ -4,7 +4,7 @@
 
 Локальная классификация заявок на русском и английском. Сравните модель с поиском по словам и изучите спорные решения.
 
-[![Маршрутизация заявок](docs/preview.png)](https://den8er.github.io/support-triage/?lang=ru)
+[![Маршрутизация заявок](docs/preview-ru.png)](https://den8er.github.io/support-triage/?lang=ru)
 
 ## Оценить классификатор
 
