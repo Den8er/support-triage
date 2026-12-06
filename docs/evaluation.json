@@ -1,0 +1,167 @@
+{
+  "top1_accuracy": 1.0,
+  "keyword_accuracy": 0.4444444444444444,
+  "auto_routed": 15,
+  "total": 18,
+  "per_queue": {
+    "access": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "billing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "delivery": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    }
+  },
+  "examples": [
+    {
+      "queue": "billing",
+      "text": "Invoice shows old address",
+      "candidate": "billing",
+      "score": 0.7272,
+      "route": "billing"
+    },
+    {
+      "queue": "billing",
+      "text": "Charged twice for subscription",
+      "candidate": "billing",
+      "score": 0.6357,
+      "route": "billing"
+    },
+    {
+      "queue": "billing",
+      "text": "Receipt for yesterday please",
+      "candidate": "billing",
+      "score": 0.647,
+      "route": "billing"
+    },
+    {
+      "queue": "billing",
+      "text": "Не вижу чек за покупку",
+      "candidate": "billing",
+      "score": 0.4937,
+      "route": "review"
+    },
+    {
+      "queue": "billing",
+      "text": "Как получить возврат оплаты",
+      "candidate": "billing",
+      "score": 0.69,
+      "route": "billing"
+    },
+    {
+      "queue": "billing",
+      "text": "Списали деньги повторно",
+      "candidate": "billing",
+      "score": 0.5556,
+      "route": "billing"
+    },
+    {
+      "queue": "access",
+      "text": "Password reset link expired",
+      "candidate": "access",
+      "score": 0.8574,
+      "route": "access"
+    },
+    {
+      "queue": "access",
+      "text": "Login asks for another code",
+      "candidate": "access",
+      "score": 0.7508,
+      "route": "access"
+    },
+    {
+      "queue": "access",
+      "text": "My account is locked again",
+      "candidate": "access",
+      "score": 0.8032,
+      "route": "access"
+    },
+    {
+      "queue": "access",
+      "text": "Нужен новый код входа",
+      "candidate": "access",
+      "score": 0.4822,
+      "route": "review"
+    },
+    {
+      "queue": "access",
+      "text": "Как поменять пароль",
+      "candidate": "access",
+      "score": 0.7052,
+      "route": "access"
+    },
+    {
+      "queue": "access",
+      "text": "Восстановите мой профиль",
+      "candidate": "access",
+      "score": 0.7774,
+      "route": "access"
+    },
+    {
+      "queue": "delivery",
+      "text": "Shipment tracking stopped",
+      "candidate": "delivery",
+      "score": 0.8794,
+      "route": "delivery"
+    },
+    {
+      "queue": "delivery",
+      "text": "Courier left without calling",
+      "candidate": "delivery",
+      "score": 0.4791,
+      "route": "review"
+    },
+    {
+      "queue": "delivery",
+      "text": "Box arrived empty",
+      "candidate": "delivery",
+      "score": 0.8052,
+      "route": "delivery"
+    },
+    {
+      "queue": "delivery",
+      "text": "Посылка ещё в пути",
+      "candidate": "delivery",
+      "score": 0.8505,
+      "route": "delivery"
+    },
+    {
+      "queue": "delivery",
+      "text": "Курьер перепутал адрес",
+      "candidate": "delivery",
+      "score": 0.7523,
+      "route": "delivery"
+    },
+    {
+      "queue": "delivery",
+      "text": "Где забрать заказ",
+      "candidate": "delivery",
+      "score": 0.5715,
+      "route": "delivery"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+queue,text
+billing,Send my invoice
+billing,Refund the duplicate charge
+billing,Update billing details
+billing,I paid twice
+billing,Missing payment receipt
+billing,Please change the invoice address
+billing,Card payment failed
+billing,Where is my refund
+billing,Пришлите счёт
+billing,Оплата списалась дважды
+billing,Нужен чек
+billing,Оплачу другой картой
+billing,Верните платёж
+billing,Ошибка оплаты заказа
+billing,Счёт на компанию
+billing,Проверьте сумму списания
+access,Reset my password
+access,Cannot login today
+access,Locked out of account
+access,My verification code expired
+access,Login link fails
+access,Forgot account password
+access,Unlock my profile
+access,Lost access to email
+access,Забыл пароль
+access,Не могу войти
+access,Заблокирован аккаунт
+access,Истёк код входа
+access,Сброс пароля
+access,Восстановите доступ
+access,Не пришёл код подтверждения
+access,Профиль заблокирован
+delivery,Track my parcel
+delivery,Late shipment
+delivery,Change delivery address
+delivery,Courier never arrived
+delivery,Package lost in transit
+delivery,Where is the tracking link
+delivery,Parcel arrived damaged
+delivery,When will my order arrive
+delivery,Где моя посылка
+delivery,Задержка доставки
+delivery,Курьер не приехал
+delivery,Изменить адрес доставки
+delivery,Нужен трек номер
+delivery,Заказ застрял в пути
+delivery,Когда привезут товар
+delivery,Посылка повреждена
